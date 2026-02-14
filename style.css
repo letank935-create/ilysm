@@ -1,0 +1,188 @@
+/* Font Face */
+@font-face {
+    font-family: 'Sloop';
+    src: url('Sloop Script Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Horizon';
+    src: url('Horizon_Regular.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'JustMeAgainDownHere';
+    src: url('JustMeAgainDownHere.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'HorizonOutlined';
+    src: url('Horizon_Outlined.otf') format('opentype');
+}
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #ffccd5, #ffe6ea);
+    color: #8b0000;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle, #ff4d6d, #c9184a);
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Horizon', serif;
+    font-size: 1.0rem;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in-out;
+    margin-top: 200px;
+}
+
+.name {
+    font-family: 'HorizonOutlined', serif;
+    font-size: 5.5rem;
+    display: block;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.scroll-text {
+    font-size: 1.2rem;
+    animation: bounce 2s infinite;
+    margin-top: 130px;
+}
+
+/* Letter Section */
+.letter-section {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.letter-container {
+    width: 100%;
+    max-width: 700px;
+    background: rgba(255, 0, 0, 0.1);
+    padding: 40px;
+    border-radius: 20px;
+}
+
+/* Letter Design */
+.letter {
+    background: #fff5f5;
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid #c9184a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+/* Decorative top seal */
+.letter::before {
+    content: "❤️";
+    font-size: 40px;
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c9184a;
+    padding: 5px 15px;
+    border-radius: 50%;
+    color: white;
+}
+
+.letter h2 {
+    text-align: left;
+    margin-bottom: 20px;
+    color: #c9184a;
+    font-family: 'JustMeAgainDownHere', cursive;
+    font-size: 35px;
+}
+
+.letter p {
+    font-family: 'JustMeAgainDownHere', cursive;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    font-size: 25px;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+/* Picture Section */
+.picture-section {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to bottom, #ffe6ea, #ffccd5);
+}
+
+.picture-container {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.picture-container h2 {
+    font-family: 'Sloop', cursive;
+    font-size: 2.5rem;
+    color: #c9184a;
+    margin-bottom: 50px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #c9184a;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+}
